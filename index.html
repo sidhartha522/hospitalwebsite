@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sri Satyavathi Multi-Speciality Hospital</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-white to-slate-50 text-slate-800">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/90 border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="assets/download.jpeg" alt="Hospital Logo" class="h-10 w-10 rounded-full ring-2 ring-amber-500"/>
+        <div>
+          <div class="font-semibold text-slate-900 text-lg">
+            Sri Satyavathi Multi-Speciality Hospital
+          </div>
+          <div class="text-xs text-slate-500">Compassion • Precision • Trust</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#doctors" class="hover:text-slate-950">Doctors</a>
+        <a href="#services" class="hover:text-slate-950">Departments</a>
+        <a href="#insurance" class="hover:text-slate-950">Insurance</a>
+        <a href="#booking" class="hover:text-slate-950">Book</a>
+      </nav>
+
+      <a href="tel:+919676686664" class="hidden sm:inline-flex items-center gap-2 rounded-2xl px-4 py-2 text-white shadow-md bg-blue-900">
+        <i data-lucide="phone" class="w-4 h-4"></i> Emergency 24×7
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="inline-block rounded-full px-3 py-1 text-xs font-medium bg-amber-50 text-amber-500">
+          Cashless care under Aarogyasri & all major insurances
+        </span>
+        <h1 class="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">
+          World-class care in Nalgonda, with a heart.
+        </h1>
+        <p class="mt-4 text-slate-600 md:text-lg">
+          Advanced Orthopaedics, Women’s Health & Critical Care — backed by a
+          24×7 Emergency, ICU, Diagnostics & Pharmacy.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#booking" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 text-white shadow-md bg-blue-900">
+            Book Appointment <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+          <a href="https://goo.gl/maps/L2MSqA9szU48ffNw5" target="_blank" class="inline-flex items-center gap-2 rounded-2xl px-5 py-3 border border-slate-300">
+            <i data-lucide="map-pin" class="h-4 w-4"></i> Get Directions
+          </a>
+        </div>
+        <div class="mt-6 flex flex-wrap items-center gap-6 text-slate-600">
+          <div class="flex items-center gap-2"><i data-lucide="shield-check" class="h-5 w-5"></i> Aarogyasri</div>
+          <div class="flex items-center gap-2"><i data-lucide="shield-check" class="h-5 w-5"></i> Govt Health Cards (EHS)</div>
+          <div class="flex items-center gap-2"><i data-lucide="shield-check" class="h-5 w-5"></i> All Major Insurances</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="relative bg-white rounded-3xl shadow-2xl p-6 border border-slate-100">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-slate-50 p-4">
+              <i data-lucide="stethoscope" class="h-6 w-6"></i>
+              <div class="mt-2 font-semibold">Advanced OT</div>
+              <div class="text-sm text-slate-600">Aseptic theatres with modern equipment.</div>
+            </div>
+            <div class="rounded-2xl bg-slate-50 p-4">
+              <i data-lucide="heart-pulse" class="h-6 w-6"></i>
+              <div class="mt-2 font-semibold">ICU & Critical Care</div>
+              <div class="text-sm text-slate-600">Round-the-clock intensivist coverage.</div>
+            </div>
+            <div class="rounded-2xl bg-slate-50 p-4">
+              <i data-lucide="ambulance" class="h-6 w-6"></i>
+              <div class="mt-2 font-semibold">Emergency 24×7</div>
+              <div class="text-sm text-slate-600">Rapid triage & trauma response.</div>
+            </div>
+            <div class="rounded-2xl bg-slate-50 p-4">
+              <i data-lucide="hospital" class="h-6 w-6"></i>
+              <div class="mt-2 font-semibold">Diagnostics & Pharmacy</div>
+              <div class="text-sm text-slate-600">On-site labs & medicines.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTORS (simplified static cards, no booking logic) -->
+  <section id="doctors" class="mx-auto max-w-7xl px-4 py-16">
+    <h2 class="text-3xl font-bold text-slate-900 mb-8">Meet Our Doctors</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <h3 class="font-semibold">Dr. Rammanohar Surepally</h3>
+        <p class="text-sm text-slate-600">MS (Orthopaedics)</p>
+        <p class="mt-2 font-medium">Chief Orthopaedic & Trauma Surgeon</p>
+        <p class="text-sm text-slate-600">Mon–Sat, 10:00 AM – 4:00 PM</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <h3 class="font-semibold">Dr. Sampadha Surepally</h3>
+        <p class="text-sm text-slate-600">DGO, MS (OBG)</p>
+        <p class="mt-2 font-medium">Consultant Obstetrician & Gynaecologist</p>
+        <p class="text-sm text-slate-600">Mon–Sat, 10:00 AM – 4:00 PM</p>
+      </div>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <h3 class="font-semibold">Dr. G. Chaithanya</h3>
+        <p class="text-sm text-slate-600">MD (Critical Care & Internal Medicine)</p>
+        <p class="mt-2 font-medium">Consultant – Critical Care & ICU Services</p>
+        <p class="text-sm text-slate-600">24×7 (Emergency & ICU)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section id="booking" class="bg-white mx-auto max-w-7xl px-4 py-16">
+    <h2 class="text-3xl font-bold text-slate-900">Book an Appointment</h2>
+    <form class="mt-6 space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-xl"/>
+      <input type="tel" placeholder="Phone Number" class="w-full p-3 border rounded-xl"/>
+      <input type="date" class="w-full p-3 border rounded-xl"/>
+      <select class="w-full p-3 border rounded-xl">
+        <option>10:00 AM</option>
+        <option>10:30 AM</option>
+        <option>11:00 AM</option>
+      </select>
+      <textarea rows="3" placeholder="Reason / Message (optional)" class="w-full p-3 border rounded-xl"></textarea>
+      <button type="submit" class="px-5 py-3 bg-blue-900 text-white rounded-2xl">Confirm Booking</button>
+    </form>
+  </section>
+
+  <script>
+    lucide.createIcons(); // activate Lucide icons
+  </script>
+</body>
+</html>
